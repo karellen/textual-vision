@@ -24,7 +24,7 @@ use_plugin("python.coveralls")
 use_plugin("filter_resources")
 
 name = "textual-vision"
-version = "0.0.1.dev"
+version = "0.0.1"
 
 summary = "Turbo Vision UI framework architecture for Textual"
 authors = [Author("Karellen, Inc.", "supervisor@karellen.co")]
