@@ -127,7 +127,7 @@ Dependencies:
 ## Conventions
 
 - Apache-2.0 license, Karellen Inc. copyright
-- Python ≥ 3.10
+- Python ≥ 3.11
 - File headers follow Karellen convention (see kubernator for reference)
 - Test files: `*_tests.py` in the appropriate test directory
 - Package name: `textual_vision` (underscore in Python, hyphen in distribution name)

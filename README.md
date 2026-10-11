@@ -43,7 +43,7 @@ F1 Help  F10 Menu  Alt+X Exit
 
 ### Requirements
 
-- Python >= 3.10
+- Python >= 3.11
 - [Textual](https://pypi.org/project/textual/)
 
 ### Installation
